@@ -1,0 +1,6 @@
+CompileFlags:
+  Add:
+    - -I/home/boopy/dev/Projects/pro_calculator/
+    - -std=c++23
+  CompilationDatabase: build
+
